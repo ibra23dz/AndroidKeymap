@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.KeyPulse" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/kp_amber</item>
+        <item name="colorSecondary">@color/kp_teal</item>
+        <item name="android:windowBackground">@color/kp_bg</item>
+        <item name="android:statusBarColor">@color/kp_surface</item>
+        <item name="android:navigationBarColor">@color/kp_bg</item>
+    </style>
+</resources>

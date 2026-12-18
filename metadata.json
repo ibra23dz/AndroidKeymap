@@ -1,0 +1,6 @@
+{
+  "name": "KeyPulse",
+  "description": "Interactive no-root Android keyboard and mouse keymapper studio with swipe overlay bar, portrait and landscape layouts, per-game profiles, and exportable Kotlin source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

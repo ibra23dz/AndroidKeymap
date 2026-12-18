@@ -1,0 +1,11 @@
+<resources>
+    <color name="kp_bg">#0C0E11</color>
+    <color name="kp_surface">#14171C</color>
+    <color name="kp_elevated">#1B1F26</color>
+    <color name="kp_border">#262C36</color>
+    <color name="kp_text_primary">#EDF0F5</color>
+    <color name="kp_text_secondary">#98A2B3</color>
+    <color name="kp_amber">#F59E0B</color>
+    <color name="kp_teal">#14B8A6</color>
+    <color name="kp_danger">#F43F5E</color>
+</resources>

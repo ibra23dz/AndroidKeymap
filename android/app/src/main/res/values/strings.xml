@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">KeyPulse</string>
+    <string name="a11y_service_label">KeyPulse Input Mapper</string>
+    <string name="a11y_service_description">Maps hardware keyboard and mouse inputs into screen touch gestures for gaming without root access.</string>
+    <string name="notification_channel_name">KeyPulse Overlay</string>
+    <string name="notification_title">KeyPulse Overlay Active</string>
+    <string name="notification_text">Swipe from the left edge of any game to open the mapping bar.</string>
+</resources>
